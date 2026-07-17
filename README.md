@@ -460,6 +460,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 - <img src="https://cdn.worldvectorlogo.com/logos/thales-1.svg" height="14"/> [CAKM](https://github.com/sanyambassi/thales-cdsp-cakm-mcp-server) - MCP server for Thales CDSP CAKM integration, enabling secure key management, cryptographic operations, and compliance monitoring through AI assistants for Ms SQL and Oracle Databases.
 - <img src="https://cdn.worldvectorlogo.com/logos/thales-1.svg" height="14"/> [CRDP](https://github.com/sanyambassi/thales-cdsp-crdp-mcp-server) - MCP server for Thales CipherTrust Manager RestFul Data Protection service.
 - <img src="https://cdn.worldvectorlogo.com/logos/thales-1.svg" height="14"/> [CSM](https://github.com/sanyambassi/thales-cdsp-csm-mcp-server) - MCP server for Thales CipherTrust Secrets Management
+- <img src="https://github.com/favicon.ico" height="14"/> [mcp-bastion](https://github.com/Gowthaman90/mcp-bastion) - Reliability & security proxy that sits in front of any MCP server: self-healing connections, runtime tool-poisoning / shadowing / rug-pull detection, and a compliance-mapped audit trail (NIST AI RMF + OWASP LLM Top 10). Measured at 63% attack-surface coverage on the vendor-neutral [mcp-defense-bench](https://github.com/Gowthaman90/mcp-defense-bench). `npx -y mcp-bastion`
 
 <br />
 
